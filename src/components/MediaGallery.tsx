@@ -26,8 +26,8 @@ const PHOTOS = [
 ];
 
 const VIDEOS = [
-  "/tns-vid-2.MOV",
-  "/tns-vid-3.mov",
+  "/tns-vid-2.mp4",
+  "/tns-vid-3.mp4",
 ];
 
 export default function MediaGallery() {
