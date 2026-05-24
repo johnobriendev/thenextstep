@@ -13,7 +13,7 @@ const PROGRAMS = [
     heading: "One-on-One Training",
     description:
       "Personalized sessions built around your specific needs — ball handling, shooting mechanics, footwork, and basketball IQ.",
-    photo: "/tns-6.png",
+    photo: "/tns-6-v2.PNG",
     photoAlt: "Individual basketball training",
   },
   {

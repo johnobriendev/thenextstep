@@ -16,7 +16,7 @@ export default function Nav() {
         <Link href="/" className="flex items-center gap-3">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/TNS-logo.PNG"
+            src="/new-small-logo.png"
             alt={SITE.name}
             width={56}
             height={56}

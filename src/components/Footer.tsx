@@ -10,7 +10,7 @@ export default function Footer() {
           <div className="flex items-start gap-3">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/TNS-logo.PNG"
+              src="/new-small-logo.png"
               alt={SITE.name}
               width={48}
               height={48}

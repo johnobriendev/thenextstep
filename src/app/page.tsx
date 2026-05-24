@@ -1,7 +1,6 @@
 import HeroSection from "@/components/HeroSection";
-import ServiceCard from "@/components/ServiceCard";
 import Link from "next/link";
-import { COACH, SERVICES } from "@/lib/placeholder";
+import { COACH } from "@/lib/placeholder";
 
 export default function HomePage() {
   return (
@@ -9,52 +8,20 @@ export default function HomePage() {
       {/* 1 — Hero */}
       <HeroSection />
 
-      {/* 2 — What We Offer + Logo */}
-      <section className="grid lg:grid-cols-2 lg:h-screen">
-        {/* Logo side — top on mobile, right on desktop */}
-        <div className="order-first flex flex-col items-center justify-center gap-8 bg-slate-900 py-12 px-6 lg:order-last lg:py-0">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src="/TNS-logo.PNG"
-            alt="The Next Step Basketball Training"
-            className="w-64 sm:w-80 lg:w-[420px]"
-          />
-          <div className="text-center max-w-sm">
-            <p className="text-2xl sm:text-3xl font-bold text-white leading-snug">
-              TNS holds group sessions every Sunday from 12 to 1.
-            </p>
-            <p className="mt-3 text-xl sm:text-2xl font-semibold text-slate-300">
-              Call, email, or text Coach for more info.
-            </p>
-            <Link
-              href="/contact"
-              className="mt-5 inline-block rounded-full bg-blue-600 px-8 py-3 text-base font-semibold text-white transition-colors hover:bg-blue-500"
-            >
-              Contact Coach &rarr;
-            </Link>
-          </div>
-        </div>
-
-        {/* What We Offer side — left on desktop */}
-        <div className="flex flex-col justify-center bg-slate-800 px-8 py-12 lg:px-12 lg:py-0">
-          <p className="mb-3 text-sm font-semibold uppercase tracking-widest text-pink-400">
-            What We Offer
-          </p>
-          <h2 className="mb-8 text-4xl font-extrabold text-white leading-tight">
-            Programs Built to<br />Elevate Your Game
-          </h2>
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2">
-            {SERVICES.map((service) => (
-              <ServiceCard key={service.id} {...service} compact />
-            ))}
-          </div>
-          <Link
-            href="/training"
-            className="mt-8 self-start text-sm font-semibold text-blue-400 hover:text-blue-300 transition-colors"
-          >
-            Explore our programs &rarr;
-          </Link>
-        </div>
+      {/* 2 — Big Logo */}
+      <section className="flex min-h-screen items-center justify-center bg-slate-800 px-6">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src="/new-small-logo.png"
+          alt="The Next Step Basketball Training"
+          className="w-full max-w-xs sm:hidden"
+        />
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src="/new-big-logo.png"
+          alt="The Next Step Basketball Training"
+          className="hidden w-full sm:block sm:max-w-2xl lg:max-w-4xl xl:max-w-5xl"
+        />
       </section>
 
       {/* 3 — About */}
