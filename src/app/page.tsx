@@ -8,7 +8,52 @@ export default function HomePage() {
       {/* 1 — Hero */}
       <HeroSection />
 
-      {/* 2 — Big Logo */}
+      {/* 2 — New Logo Announcement */}
+      <section className="flex min-h-screen flex-col items-center justify-center bg-slate-900 py-24 text-white">
+        <div className="mx-auto max-w-2xl px-6 text-center">
+          <p className="mb-6 text-2xl font-bold leading-snug sm:text-3xl">
+            A new season deserves a new look. 🔥🏀
+          </p>
+
+          <p className="mb-6 leading-relaxed text-slate-300">
+            Over the years, THE NEXT STEP Basketball Training has built a reputation for developing talent, pushing athletes beyond limits, and creating a culture built on discipline, growth, and results.
+          </p>
+
+          <p className="mb-6 leading-relaxed text-slate-300">
+            But as we continue to elevate, we knew it was time for our brand to reflect the same energy, toughness, and intensity we bring to the court every single day.
+          </p>
+
+          <p className="mb-8 text-xl font-bold sm:text-2xl">
+            So today… we proudly introduce our NEW logo. 💥
+          </p>
+
+          <div className="mb-8 space-y-1 text-slate-300">
+            <p>Same meaning.</p>
+            <p>Same grind.</p>
+            <p>Same talent development.</p>
+            <p className="mt-2 text-xl font-extrabold text-white">NEW LOOK. 😤</p>
+          </div>
+
+          <p className="mb-6 leading-relaxed text-slate-300">
+            This isn&apos;t just a logo. It&apos;s a statement.<br />
+            A symbol of growth, evolution, and taking athletes to the NEXT LEVEL.
+          </p>
+
+          <p className="mb-8 leading-relaxed text-slate-300">
+            The mission never changed… we just upgraded the image to match the movement. 🚀🏀
+          </p>
+
+          <p className="mb-8 leading-relaxed text-slate-300">
+            Feel free to reach out directly to initiate your enrollment into our program and take the NEXT STEP in your basketball journey.
+          </p>
+
+          <p className="text-sm text-slate-500">
+            #TheNextStep #BasketballTraining #PlayerDevelopment #NextLevel #TrainDifferent #BuiltNotBorn #BasketballLife #NewEra #GrindSeason
+          </p>
+        </div>
+      </section>
+
+      {/* 3 — Big Logo */}
       <section className="flex min-h-screen items-center justify-center bg-slate-800 px-6">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
@@ -24,7 +69,7 @@ export default function HomePage() {
         />
       </section>
 
-      {/* 3 — About */}
+      {/* 4 — About */}
       <section id="about" className="flex min-h-screen flex-col justify-center bg-slate-900 py-24 text-white">
         <div className="mx-auto w-full max-w-6xl px-6">
 
@@ -89,7 +134,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 4 — Testimonials */}
+      {/* 5 — Testimonials */}
       <section className="flex min-h-screen flex-col justify-center bg-slate-800 py-24 text-white">
         <div className="mx-auto max-w-6xl px-6">
           <p className="mb-3 text-sm font-semibold uppercase tracking-widest text-pink-400">
@@ -114,7 +159,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 5 — Contact CTA */}
+      {/* 6 — Contact CTA */}
       <section className="flex min-h-screen flex-col items-center justify-center bg-slate-900 py-24 text-center text-white">
         <div className="mx-auto max-w-2xl px-6">
           <p className="mb-3 text-sm font-semibold uppercase tracking-widest text-pink-400">
