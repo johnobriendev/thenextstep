@@ -60,19 +60,21 @@ export default function HomePage() {
       </section>
 
       {/* 3 — Big Logo */}
-      <section className="flex min-h-screen items-center justify-center bg-slate-800 px-6">
+      <section className="flex h-[calc(100vh-82px)] items-center justify-center bg-slate-800 px-6 sm:min-h-screen">
         {/* Mobile: logo with labels above and below */}
-        <div className="relative flex h-screen items-center justify-center sm:hidden">
-          <p className="absolute top-24 text-center text-5xl font-bold text-pink-400 [@media(max-height:680px)]:top-8 [@media(max-height:680px)]:text-3xl">
+        <div className="grid h-full grid-rows-[auto_1fr_auto] py-10 sm:hidden [@media(max-height:680px)]:py-6">
+          <p className="text-center text-5xl font-bold text-pink-400 [@media(max-height:680px)]:text-3xl">
             Check out our new logo!
           </p>
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src="/new-small-logo.png"
-            alt="The Next Step Basketball Training"
-            className="w-full max-w-xs"
-          />
-          <p className="absolute bottom-24 text-center text-5xl font-bold text-white [@media(max-height:680px)]:bottom-8 [@media(max-height:680px)]:text-3xl">
+          <div className="flex items-center justify-center">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/new-small-logo.png"
+              alt="The Next Step Basketball Training"
+              className="w-full max-w-xs"
+            />
+          </div>
+          <p className="text-center text-5xl font-bold text-white [@media(max-height:680px)]:text-3xl">
             The Next Step Basketball Training
           </p>
         </div>
