@@ -9,7 +9,7 @@ export default function HomePage() {
       <HeroSection />
 
       {/* 2 — New Logo Announcement */}
-      <section className="flex h-screen flex-col items-center justify-center bg-slate-900 px-6 text-white">
+      <section className="flex min-h-screen flex-col items-center justify-center bg-slate-900 px-6 py-16 text-white">
         <div className="mx-auto w-full max-w-2xl lg:max-w-5xl">
 
           {/* Headline — full width */}
@@ -63,7 +63,7 @@ export default function HomePage() {
       <section className="flex min-h-screen items-center justify-center bg-slate-800 px-6">
         {/* Mobile: logo with labels above and below */}
         <div className="relative flex h-screen items-center justify-center sm:hidden">
-          <p className="absolute top-24 text-center text-5xl font-bold text-pink-400">
+          <p className="absolute top-24 text-center text-5xl font-bold text-pink-400 [@media(max-height:680px)]:top-8 [@media(max-height:680px)]:text-3xl">
             Check out our new logo!
           </p>
           {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -72,7 +72,7 @@ export default function HomePage() {
             alt="The Next Step Basketball Training"
             className="w-full max-w-xs"
           />
-          <p className="absolute bottom-24 text-center text-5xl font-bold text-white">
+          <p className="absolute bottom-24 text-center text-5xl font-bold text-white [@media(max-height:680px)]:bottom-8 [@media(max-height:680px)]:text-3xl">
             The Next Step Basketball Training
           </p>
         </div>
