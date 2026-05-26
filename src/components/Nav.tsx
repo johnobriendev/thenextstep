@@ -10,7 +10,7 @@ export default function Nav() {
   const [menuOpen, setMenuOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 bg-slate-900 text-white shadow-md">
+    <header className="sticky top-0 z-50 bg-slate-950 text-white shadow-md border-b-2 border-slate-700">
       <nav className="mx-auto flex max-w-6xl items-center justify-between px-6 py-3">
         {/* Logo */}
         <Link href="/" className="flex items-center gap-3">
@@ -63,7 +63,7 @@ export default function Nav() {
 
       {/* Mobile dropdown */}
       {menuOpen && (
-        <div className="border-t border-slate-700 bg-slate-900 px-6 pb-6 md:hidden">
+        <div className="border-t border-slate-700 bg-slate-950 px-6 pb-6 md:hidden">
           <ul className="flex flex-col pt-2">
             {NAV_LINKS.map((link) => (
               <li key={link.href}>

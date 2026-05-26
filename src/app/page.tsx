@@ -9,45 +9,51 @@ export default function HomePage() {
       <HeroSection />
 
       {/* 2 — New Logo Announcement */}
-      <section className="flex min-h-screen flex-col items-center justify-center bg-slate-900 py-24 text-white">
-        <div className="mx-auto max-w-2xl px-6 text-center">
-          <p className="mb-6 text-2xl font-bold leading-snug sm:text-3xl">
+      <section className="flex h-screen flex-col items-center justify-center bg-slate-900 px-6 text-white">
+        <div className="mx-auto w-full max-w-2xl lg:max-w-5xl">
+
+          {/* Headline — full width */}
+          <p className="mb-4 text-center text-2xl font-extrabold leading-tight sm:text-3xl lg:mb-6 lg:text-5xl">
             A new season deserves a new look. 🔥🏀
           </p>
 
-          <p className="mb-6 leading-relaxed text-slate-300">
-            Over the years, THE NEXT STEP Basketball Training has built a reputation for developing talent, pushing athletes beyond limits, and creating a culture built on discipline, growth, and results.
-          </p>
+          {/* Two-column on desktop, single column on mobile */}
+          <div className="grid gap-4 lg:grid-cols-2 lg:gap-10">
 
-          <p className="mb-6 leading-relaxed text-slate-300">
-            But as we continue to elevate, we knew it was time for our brand to reflect the same energy, toughness, and intensity we bring to the court every single day.
-          </p>
+            {/* Left column */}
+            <div className="space-y-3 text-base leading-snug text-slate-300 lg:text-lg">
+              <p>
+                Over the years, THE NEXT STEP Basketball Training has built a reputation for developing talent, pushing athletes beyond limits, and creating a culture built on discipline, growth, and results.
+              </p>
+              <p>
+                But as we continue to elevate, we knew it was time for our brand to reflect the same energy, toughness, and intensity we bring to the court every single day.
+              </p>
+              <p className="text-lg font-bold text-white lg:text-xl">
+                So today… we proudly introduce our NEW logo. 💥
+              </p>
+            </div>
 
-          <p className="mb-8 text-xl font-bold sm:text-2xl">
-            So today… we proudly introduce our NEW logo. 💥
-          </p>
-
-          <div className="mb-8 space-y-1 text-slate-300">
-            <p>Same meaning.</p>
-            <p>Same grind.</p>
-            <p>Same talent development.</p>
-            <p className="mt-2 text-xl font-extrabold text-white">NEW LOOK. 😤</p>
+            {/* Right column */}
+            <div className="space-y-3 text-base leading-snug text-slate-300 lg:text-lg">
+              <div>
+                <p>Same meaning.</p>
+                <p>Same grind.</p>
+                <p>Same talent development.</p>
+                <p className="text-xl font-extrabold text-white lg:text-2xl">NEW LOOK. 😤</p>
+              </div>
+              <p>
+                This isn&apos;t just a logo. It&apos;s a statement. A symbol of growth, evolution, and taking athletes to the NEXT LEVEL.
+              </p>
+              <p>
+                The mission never changed… we just upgraded the image to match the movement. 🚀🏀
+              </p>
+              <p>
+                Feel free to reach out directly to initiate your enrollment into our program and take the NEXT STEP in your basketball journey.
+              </p>
+            </div>
           </div>
 
-          <p className="mb-6 leading-relaxed text-slate-300">
-            This isn&apos;t just a logo. It&apos;s a statement.<br />
-            A symbol of growth, evolution, and taking athletes to the NEXT LEVEL.
-          </p>
-
-          <p className="mb-8 leading-relaxed text-slate-300">
-            The mission never changed… we just upgraded the image to match the movement. 🚀🏀
-          </p>
-
-          <p className="mb-8 leading-relaxed text-slate-300">
-            Feel free to reach out directly to initiate your enrollment into our program and take the NEXT STEP in your basketball journey.
-          </p>
-
-          <p className="text-sm text-slate-500">
+          <p className="mt-4 text-center text-xs text-slate-500 lg:mt-6 lg:text-sm">
             #TheNextStep #BasketballTraining #PlayerDevelopment #NextLevel #TrainDifferent #BuiltNotBorn #BasketballLife #NewEra #GrindSeason
           </p>
         </div>
@@ -55,12 +61,22 @@ export default function HomePage() {
 
       {/* 3 — Big Logo */}
       <section className="flex min-h-screen items-center justify-center bg-slate-800 px-6">
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src="/new-small-logo.png"
-          alt="The Next Step Basketball Training"
-          className="w-full max-w-xs sm:hidden"
-        />
+        {/* Mobile: logo with labels above and below */}
+        <div className="relative flex h-screen items-center justify-center sm:hidden">
+          <p className="absolute top-24 text-center text-5xl font-bold text-pink-400">
+            Check out our new logo!
+          </p>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/new-small-logo.png"
+            alt="The Next Step Basketball Training"
+            className="w-full max-w-xs"
+          />
+          <p className="absolute bottom-24 text-center text-5xl font-bold text-white">
+            The Next Step Basketball Training
+          </p>
+        </div>
+        {/* Desktop */}
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src="/new-big-logo.png"
