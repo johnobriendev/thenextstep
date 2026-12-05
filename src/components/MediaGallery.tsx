@@ -23,11 +23,14 @@ const PHOTOS = [
   "/tsu.png",
   "/cover-4.jpg",
   "/cover-5.png",
+  "/alnew2.jpg",
+  "/alnew3.PNG",
 ];
 
 const VIDEOS = [
   "/tns-vid-2.mp4",
   "/tns-vid-3.mp4",
+  "/alnew1.mov",
 ];
 
 export default function MediaGallery() {
